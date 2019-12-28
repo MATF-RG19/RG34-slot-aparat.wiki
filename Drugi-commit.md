@@ -1,2 +1,3 @@
-Dodavanje raznih elemenata na scenu ukljucujuci i elemente na kojima ce se nalaziti brojevi koji ce se vrteti. Dodala sam dva kvadra koja sam dobila odgovarajucim transformacijama i jednu trostranu prizmu. Dodala sam i funkciju on_keyboard koja na slova a,s,d i w pomera kameru. U narednoj nedelji planiram da postavim osvetljenje, da dodam dugme koje ce pokretati igru i funkciju koja ce vrteti brojeve na ekranu.
+Dodavanje raznih elemenata na scenu ukljucujuci i konzole na kojima ce se nalaziti elementi koji ce se smenjivati. Dodala sam dva kvadra koja sam dobila odgovarajucim transformacijama i jednu trostranu prizmu. Dodala sam i funkciju on_keyboard koja na slova a,s,d i w pomera kameru. U narednoj nedelji planiram da postavim osvetljenje, da dodam dugme koje ce pokretati igru i funkciju koja ce smenjivati elemete na ekranu.
+
 ![](https://github.com/MATF-RG19/RG34-slot-aparat/blob/master/slike/drugi.png)
