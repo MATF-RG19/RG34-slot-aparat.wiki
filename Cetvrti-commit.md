@@ -6,4 +6,4 @@ Pritiskom na desno dugme kredit se umanjuje za dva, a u slucaju pobede kredit se
 ![](https://github.com/MATF-RG19/RG34-slot-aparat/blob/master/slike/cetvrti3.png)
 Kada ostanemo bez kredita mozemo ponovo pokrenuti igricu pritiskom na taster 'r'. 
 ![](https://github.com/MATF-RG19/RG34-slot-aparat/blob/master/slike/cetvrti4.png)
-Za sledecu nedelju planiram da postavim teksture na sam aparat i na neke elemente na konzoli.
+Za sledecu nedelju planiram da postavim teksture.
